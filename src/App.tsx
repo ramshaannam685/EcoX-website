@@ -179,20 +179,17 @@ function App() {
               </div>
               
               <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start">
-                <button className="group relative px-10 py-5 bg-gradient-to-r from-emerald-500 via-cyan-500 to-emerald-500 rounded-2xl font-bold text-lg transition-all duration-500 hover:scale-110 hover:shadow-[0_0_40px_rgba(16,185,129,0.6)] focus:outline-none overflow-hidden">
+                <a
+                  href="https://studio--studio-5053909228-90740.us-central1.hosted.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative px-10 py-5 bg-gradient-to-r from-emerald-500 via-cyan-500 to-emerald-500 rounded-2xl font-bold text-lg transition-all duration-500 hover:scale-110 hover:shadow-[0_0_40px_rgba(16,185,129,0.6)] focus:outline-none overflow-hidden flex items-center justify-center"
+                >
                   <span className="relative z-10 flex items-center justify-center">
                     Start Tracking <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-2 transition-transform duration-300" />
                   </span>
                   <div className="absolute inset-0 bg-gradient-to-r from-emerald-600 to-cyan-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                </button>
-                <button className="group relative px-10 py-5 backdrop-blur-xl bg-slate-800/50 border-2 border-emerald-500/30 rounded-2xl font-bold text-lg transition-all duration-500 hover:bg-slate-800/70 hover:scale-110 hover:border-emerald-400 focus:outline-none">
-                  <span className="flex items-center justify-center">
-                    View Demo
-                    <div className="ml-3 w-6 h-6 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full flex items-center justify-center">
-                      <div className="w-2 h-2 bg-white rounded-full group-hover:scale-125 transition-transform duration-300" />
-                    </div>
-                  </span>
-                </button>
+                </a>
               </div>
             </div>
 
