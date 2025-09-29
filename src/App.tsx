@@ -856,7 +856,7 @@ function App() {
                     {
                       icon: <Mail className="h-8 w-8 text-white" />,
                       title: "Email",
-                      details: ["suryapratik12@gmail.com", "support@ecox.com"],
+                      details: ["suryapratik12@gmail.com"],
                       gradient: "from-emerald-400 to-cyan-400"
                     },
                     {
